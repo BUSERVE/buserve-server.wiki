@@ -1,4 +1,17 @@
-# 브랜치 전략
+# Commit 규칙
+```git commit -m "feat: commit messages"```
+
+- feat : 새로운 기능 추가, 기존의 기능을 요구 사항에 맞추어 수정
+- fix : 기능에 대한 버그 수정
+- build : 빌드 관련 수정
+- chore : 패키지 매니저 수정, 그 외 기타 수정 ex) .gitignore
+- docs : 문서(주석) 수정
+- style : 코드 스타일, 포맷팅에 대한 수정
+- refactor : 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변경
+- release : 버전 릴리즈
+- merge : 병합
+
+# Branch 생성 규칙
 ![image](https://github.com/BUSERVE/buserve-server/assets/55042337/3ee5117f-63b9-4ac3-b441-df41e6a7327d)
 ## main 
 * 제품으로 출시될 수 있는 브랜치
