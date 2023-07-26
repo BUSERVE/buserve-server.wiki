@@ -30,6 +30,6 @@
 
 ## feature
 * 각 기능을 개발하는 브랜치
-* develop 브랜치로부터 "feature/기능" 브랜치를 만들어 기능을 개발한다.
-* ex) 예약 기능을 만들 시 "feature/reservation"
+* develop 브랜치로부터 "feature/{issue-number}-{기능 요약}" 브랜치를 만들어 기능을 개발한다.
+* ex) 5번 이슈의 예약 기능을 만들 시 "feature/5-reservation"
 * 기능 개발이 끝나면 develop branch로 PR을 보낸다.
