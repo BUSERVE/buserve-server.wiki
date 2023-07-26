@@ -11,6 +11,13 @@
 - release : 버전 릴리즈
 - merge : 병합
 
+# PR 규칙
+
+# Issue 규칙
+- Issue 템플릿에 따라 목적, 작업 상세 내용, (필요 시)참고 사항을 적어준다.
+- 목적에 맞는 Label을 설정한다.
+- Projects에서 Buserve Server를 선택한다.
+
 # Branch 생성 규칙
 ![image](https://github.com/BUSERVE/buserve-server/assets/55042337/3ee5117f-63b9-4ac3-b441-df41e6a7327d)
 ## main 
